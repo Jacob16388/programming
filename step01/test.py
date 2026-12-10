@@ -35,8 +35,5 @@ print("    Onion Rings ............. $3.00")
 print("  DRINKS")
 print("    Bottled Water ........... $1.25")
 print(" +--------------------------------------+")
-print(" Today's special: the "Debugger" Burger")
 print(" Ask about our 'combo' deals!")
 #print("Debug mode is on.")
-
-print(C:\\BPA\\scores.txt)
